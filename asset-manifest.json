@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/gitname.github.io/static/css/main.f855e6bc.css",
+    "main.js": "/gitname.github.io/static/js/main.35161ce7.js",
+    "static/js/453.fd2f0c4a.chunk.js": "/gitname.github.io/static/js/453.fd2f0c4a.chunk.js",
+    "static/media/logo.svg": "/gitname.github.io/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "index.html": "/gitname.github.io/index.html",
+    "main.f855e6bc.css.map": "/gitname.github.io/static/css/main.f855e6bc.css.map",
+    "main.35161ce7.js.map": "/gitname.github.io/static/js/main.35161ce7.js.map",
+    "453.fd2f0c4a.chunk.js.map": "/gitname.github.io/static/js/453.fd2f0c4a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.35161ce7.js"
+  ]
+}
